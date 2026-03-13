@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+.form_container {
+    width: 100%;
+    max-width: 290px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 3px #999;
+}
+
+.form_container h1 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form_container h1::after {
+    content: "";
+    background: red;
+    width: 29px;
+    height: 5px;
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+}
+
+.form_container form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input_box {
+    position: relative;
+}
+
+.input_box input {
+    width: 100%;
+    padding: 8px;
+    outline: none;
+    border: none;
+    border-bottom: 2px solid #ddd;
+}
+
+.input_box::before {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: red;
+    position: absolute;
+    bottom: 0;
+    transition: width 0.5s ease;
+
+}
+
+.input_box:focus-within::before {
+    width: 100%;
+}
+
+.form_container form .Continue_btn {
+    background-color: rgb(192, 58, 80);
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: all 0.5s ease;
+}
+
+.Continue_btn:hover {
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+.form_container .social_media {
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.media_links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.media_links a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.media_links .twitter {
+    background-color: skyblue;
+}
+
+.media_links .facebook {
+    background-color: rgb(46, 106, 179);
+}
+
+.media_links a i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.media_links .twitter:hover,
+.facebook:hover {
+    opacity: 0.9;
+}
